@@ -11,7 +11,7 @@
   "dependencies": {
     "@markdoc/markdoc": "*",
     "@markdoc/next.js": "*",
-    "next": "12.1.4",
+    "next": "16.3.3",
     "react": "18.0.0",
     "react-dom": "18.0.0"
   },
